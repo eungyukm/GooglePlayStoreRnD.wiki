@@ -1,0 +1,1 @@
+PlayConsole에 프로젝트를 업로드 하기 위해서는 AAB File로 빌드 해야 합니다.
